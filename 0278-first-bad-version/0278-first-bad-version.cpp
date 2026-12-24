@@ -11,6 +11,7 @@ public:
             int mid = start + (end - start) / 2;
 
             if(isBadVersion(mid)) {
+                
                 end = mid;
             }
             else {
