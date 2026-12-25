@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0035-search-insert-position) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0739-daily-temperatures) |
@@ -36,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0278-first-bad-version) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
