@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0739-daily-temperatures) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Stack
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
