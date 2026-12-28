@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> getRow(int rowIndex) {
-        vector<vector<int>> result;
+        // vector<vector<int>> result;
         vector<int> current, previous;
 
         for(int i = 0; i < rowIndex+1; i++) {
@@ -15,7 +15,7 @@ public:
                 current.push_back(1);
             }
 
-            result.push_back(current);
+            // result.push_back(current);
 
             previous = current;
             current.clear();
