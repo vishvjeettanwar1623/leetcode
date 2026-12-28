@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0136-single-number) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0739-daily-temperatures) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Hash Table
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0066-plus-one) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -87,4 +89,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0119-pascals-triangle-ii) |
+## Simulation
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+## Combinatorics
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+## Number Theory
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
 <!---LeetCode Topics End-->
