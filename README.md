@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0739-daily-temperatures) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
