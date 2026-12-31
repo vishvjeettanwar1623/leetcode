@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0118-pascals-triangle) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
 ## String Matching
