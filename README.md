@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -113,4 +116,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
