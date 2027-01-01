@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0739-daily-temperatures) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0496-next-greater-element-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sorting
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/vishvjeettanwar1623/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Stack
 |  |
@@ -124,12 +127,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
