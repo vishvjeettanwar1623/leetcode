@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> majorityElement(vector<int>& nums) {
-                int candidate1 =0;
+        int candidate1 =0;
         int candidate2 =1;
 
         int count1 =0;
