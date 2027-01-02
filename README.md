@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0217-contains-duplicate) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0011-container-with-most-water) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0283-move-zeroes) |
 ## Greedy
@@ -164,4 +167,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0238-product-of-array-except-self) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/vishvjeettanwar1623/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
